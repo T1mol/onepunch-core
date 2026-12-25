@@ -1,0 +1,1 @@
+{"required":true,"package":"com.onepunch.core.mixin","compatibilityLevel":"JAVA_21","mixins":["PlayerEntityMixin"],"client":["InventoryScreenMixin","PlayerEntityRendererMixin"],"injectors":{"defaultRequire":1}}
